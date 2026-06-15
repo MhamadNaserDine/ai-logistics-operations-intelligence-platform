@@ -1,0 +1,34 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: logistics_ai_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./database:/app/database
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./api:/app/api
+      - ./src:/app/src
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    container_name: logistics_ai_dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://api:8000
+    depends_on:
+      - api
+    volumes:
+      - ./dashboard:/app/dashboard
+      - ./database:/app/database
+      - ./data:/app/data
+      - ./reports:/app/reports
+    restart: unless-stopped

@@ -1,0 +1,7 @@
+forecast_month,forecasted_demand,model_used
+2026-05,3821.86,Linear Regression
+2026-06,3786.53,Linear Regression
+2026-07,3832.95,Linear Regression
+2026-08,3841.79,Linear Regression
+2026-09,3841.44,Linear Regression
+2026-10,3853.89,Linear Regression

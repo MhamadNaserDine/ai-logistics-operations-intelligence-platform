@@ -1,0 +1,208 @@
+.main {
+    background-color: #f7f9fc;
+}
+
+.block-container {
+    padding-top: 3.5rem;
+    padding-bottom: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+.main-title {
+    font-size: 34px;
+    font-weight: 800;
+    color: #102033;
+    margin-bottom: 0px;
+    line-height: 1.3;
+    padding-top: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #5f6b7a;
+    margin-top: 6px;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #102033;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.metric-card {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid #e6eaf0;
+    box-shadow: 0 4px 14px rgba(16, 32, 51, 0.06);
+    min-height: 130px;
+}
+
+.metric-label {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.metric-value {
+    color: #102033;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.25;
+    word-break: break-word;
+}
+
+.metric-note {
+    color: #7b8794;
+    font-size: 13px;
+    margin-top: 6px;
+    line-height: 1.4;
+}
+
+.info-box {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    border-left: 5px solid #2563eb;
+    border-top: 1px solid #e6eaf0;
+    border-right: 1px solid #e6eaf0;
+    border-bottom: 1px solid #e6eaf0;
+    box-shadow: 0 4px 14px rgba(16, 32, 51, 0.05);
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.success-box {
+    background: #ecfdf5;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #a7f3d0;
+    color: #065f46;
+    font-weight: 600;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.warning-box {
+    background: #fff7ed;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #fed7aa;
+    color: #9a3412;
+    font-weight: 600;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.danger-box {
+    background: #fef2f2;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    font-weight: 600;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.small-text {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+div[data-testid="stSidebar"] {
+    background-color: #102033;
+}
+
+div[data-testid="stSidebar"] * {
+    color: white;
+}
+
+div[data-testid="stSidebar"] .stSuccess {
+    background-color: #d1fae5;
+    color: #065f46;
+    border-radius: 10px;
+}
+
+div[data-testid="stSidebar"] code {
+    color: #102033;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    height: 45px;
+    font-weight: 700;
+    border: 1px solid #d0d7e2;
+}
+
+.stButton > button:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+hr {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+div[data-testid="stDataFrame"] {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e6eaf0;
+}
+
+div[data-testid="stPlotlyChart"] {
+    background: white;
+    border-radius: 16px;
+    padding: 10px;
+    border: 1px solid #e6eaf0;
+    box-shadow: 0 4px 14px rgba(16, 32, 51, 0.04);
+}
+
+@media (max-width: 900px) {
+    .block-container {
+        padding-left: 1.2rem;
+        padding-right: 1.2rem;
+        padding-top: 3rem;
+    }
+
+    .main-title {
+        font-size: 28px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .metric-value {
+        font-size: 24px;
+    }
+}
+
+/* Make selectbox and dropdown feel clickable */
+div[data-baseweb="select"] {
+    cursor: pointer !important;
+}
+
+div[data-baseweb="select"] * {
+    cursor: pointer !important;
+}
+
+div[data-testid="stSelectbox"] {
+    cursor: pointer !important;
+}
+
+div[data-testid="stSelectbox"] * {
+    cursor: pointer !important;
+}
